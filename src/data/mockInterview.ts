@@ -1,0 +1,78 @@
+import { Interview } from "@/types/interview";
+
+export const mockInterviews: Interview[] = [
+  {
+    id: "interview-1",
+    title: "Senior Frontend Developer Interview",
+    candidateName: "Alice Johnson",
+    position: "Senior Frontend Developer",
+    interviewerName: "John Smith",
+    date: "2024-01-15T10:00:00Z",
+    duration: 3600, // 1 hour
+    status: "completed",
+    audioUrl: "/assets/tone-test.mp3",
+    transcriptId: "transcript-1",
+    analysisId: "analysis-1",
+    tags: ["technical", "react", "javascript"],
+    createdAt: "2024-01-15T09:30:00Z",
+    updatedAt: "2024-01-15T11:30:00Z",
+  },
+  {
+    id: "interview-2",
+    title: "Product Manager Interview",
+    candidateName: "Bob Wilson",
+    position: "Product Manager",
+    interviewerName: "Sarah Davis",
+    date: "2024-01-14T14:00:00Z",
+    duration: 2700, // 45 minutes
+    status: "processing",
+    audioUrl: "/assets/tone-test.mp3",
+    tags: ["strategy", "leadership"],
+    createdAt: "2024-01-14T13:30:00Z",
+    updatedAt: "2024-01-14T15:00:00Z",
+  },
+  {
+    id: "interview-3",
+    title: "Junior Developer Interview",
+    candidateName: "Carol Brown",
+    position: "Junior Developer",
+    interviewerName: "Mike Johnson",
+    date: "2024-01-13T16:00:00Z",
+    duration: 1800, // 30 minutes
+    status: "completed",
+    audioUrl: "/assets/tone-test.mp3",
+    transcriptId: "transcript-3",
+    analysisId: "analysis-3",
+    tags: ["entry-level", "python"],
+    createdAt: "2024-01-13T15:30:00Z",
+    updatedAt: "2024-01-13T17:00:00Z",
+  },
+  {
+    id: "interview-4",
+    title: "Data Scientist Interview",
+    candidateName: "David Lee",
+    position: "Data Scientist",
+    interviewerName: "Emily Chen",
+    date: "2024-01-12T11:00:00Z",
+    duration: 4200, // 70 minutes
+    status: "failed",
+    audioUrl: "/assets/tone-test.mp3",
+    tags: ["data-science", "machine-learning"],
+    createdAt: "2024-01-12T10:30:00Z",
+    updatedAt: "2024-01-12T12:30:00Z",
+  },
+  {
+    id: "interview-5",
+    title: "UX Designer Interview",
+    candidateName: "Eva Martinez",
+    position: "UX Designer",
+    interviewerName: "Alex Thompson",
+    date: "2024-01-11T13:00:00Z",
+    duration: 2400, // 40 minutes
+    status: "pending",
+    audioUrl: "/assets/tone-test.mp3",
+    tags: ["design", "user-experience"],
+    createdAt: "2024-01-11T12:30:00Z",
+    updatedAt: "2024-01-11T12:30:00Z",
+  },
+];
